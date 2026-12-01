@@ -1,3 +1,9 @@
+## [1.5.1](https://github.com/sturman/bus-lviv-bot/compare/v1.5.0...v1.5.1) (2026-12-01)
+
+### Bug Fixes
+
+* **cdk:** enable recommended feature flags for aws-cdk-lib 2.278.0 ([76f0d4e](https://github.com/sturman/bus-lviv-bot/commit/76f0d4e6d19257d9240bb0c21cca4a8d9c721ed0))
+
 ## [1.5.0](https://github.com/sturman/bus-lviv-bot/compare/v1.4.2...v1.5.0) (2026-11-24)
 
 ### Features
