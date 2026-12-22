@@ -1,0 +1,4 @@
+{
+  "entry": ["functions/bus-lviv-bot/index.ts"],
+  "ignoreDependencies": ["esbuild", "conventional-changelog-conventionalcommits"]
+}
